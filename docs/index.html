@@ -3,290 +3,212 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Engineering project portfolio of Chayut Nitipalakorn, documenting problems, design decisions, implementation, and tested results.">
-  <meta name="theme-color" content="#07111f">
-  <title>Chayut Nitipalakorn | Engineering Project Portfolio</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307111f'/%3E%3Cpath d='M17 20v24h10V33h10v11h10V20H37v9H27v-9z' fill='%235eead4'/%3E%3C/svg%3E">
+  <meta name="description" content="Chayut Nitipalakorn, mechatronics engineering student at KMUTT. Project write-ups: ESP32 gauge reader, worm gearbox CAD, ABU Robocon drive wiring.">
+  <title>Chayut Nitipalakorn | Engineering Projects</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Chayut Nitipalakorn, home">
-      <span class="brand-mark">CN</span>
-      <span class="brand-text">CHAYUT<br>NITIPALAKORN</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      <span></span><span></span><span></span><span class="sr-only">Open navigation</span>
-    </button>
-    <nav id="site-nav" aria-label="Main navigation">
-      <a href="#gauge-reader">Gauge Reader</a>
-      <a href="#worm-gearbox">CAD Assembly</a>
-      <a href="#robocon">Robocon</a>
-    </nav>
+    <div class="bar">
+      <a class="name" href="#top">Chayut Nitipalakorn</a>
+      <nav aria-label="Main">
+        <a href="#gauge-reader">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/EIFFELJAA" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="main">
-    <section class="project-overview" id="top">
-      <div class="overview-copy">
-        <p class="eyebrow"><span></span> Engineering Project Portfolio</p>
-        <h1>Projects, decisions,<br>and <em>tested outcomes.</em></h1>
-        <p>Two academic engineering projects and one competition build, documenting design decisions, hands-on work, and results.</p>
-      </div>
-      <div class="project-index" aria-label="Project index">
-        <a href="#gauge-reader"><span>01 · Embedded Systems</span><b>AI-Assisted Pressure Gauge Reading &amp; Embedded Resistor Calculator</b><i>Embedded firmware · AI · IoT</i></a>
-        <a href="#worm-gearbox"><span>02 · Mechanical Design</span><b>Parametric Worm Gearbox CAD Assembly</b><i>Mechanical design · Inventor · 2D drawings</i></a>
-        <a href="#robocon"><span>03 · Competition Build</span><b>ABU Robocon Electrical Subsystem</b><i>Motor testing · Drivetrain wiring</i></a>
+  <main id="top">
+    <section class="intro text">
+      <img class="portrait" src="assets/profile.png" alt="Chayut Nitipalakorn" width="354" height="472">
+      <div>
+        <h1>Chayut Nitipalakorn</h1>
+        <p class="sub">Mechatronics engineering student, KMUTT (King Mongkut's University of Technology Thonburi)</p>
+        <p>This page documents three projects I worked on: an ESP32 camera device that reads pressure gauges, a worm gearbox assembly modelled in Autodesk Inventor, and the drive wiring for our ABU Robocon robot. For each one I describe what I was responsible for and how the work was checked or tested.</p>
       </div>
     </section>
 
-    <section class="section projects" id="projects">
-      <article class="project-card project-case-study project-featured" id="gauge-reader">
-        <div class="project-number">01</div>
-        <div class="project-case-body">
-          <div class="project-content case-study-intro">
-            <div class="project-meta"><span>2026</span><span>Academic prototype</span><span>Embedded firmware &amp; IoT co-developer · 2-person team</span></div>
-            <h3>AI-Assisted Pressure Gauge Reading &amp; Embedded Resistor Calculator</h3>
-            <p>Co-developed an ESP32-S3-CAM prototype for local 4/5-band resistor calculations and pressure-gauge image analysis using an OV5640 camera and the Gemini HTTPS REST API.</p>
-            <div class="tag-row"><span>ESP32-S3-CAM</span><span>Gemini Cloud AI</span><span>IoT</span><span>System Integration</span></div>
-          </div>
+    <nav class="toc text" aria-label="Projects on this page">
+      <ol>
+        <li><a href="#gauge-reader">AI-assisted pressure gauge reader and resistor calculator</a> <span>2026, embedded / IoT</span></li>
+        <li><a href="#worm-gearbox">Parametric worm gearbox CAD assembly</a> <span>2025, mechanical design</span></li>
+        <li><a href="#robocon">ABU Robocon electrical subsystem</a> <span>2026, motors and wiring</span></li>
+      </ol>
+    </nav>
 
-          <div class="project-summary-grid" aria-label="AI gauge and resistor reader project summary">
-            <section><span>01 / PROBLEM</span><h4>Manual readings can be slow or inaccurate</h4><p>Small resistor bands and detailed pressure-gauge scales are easy to misread, especially when a fast status decision is needed.</p></section>
-            <section><span>02 / APPROACH</span><h4>Split tasks between edge and cloud</h4><p>The ESP32-S3 handles resistor calculations locally, while camera images are sent to Gemini for gauge analysis.</p></section>
-            <section><span>03 / WORK</span><h4>Integrated both operating modes</h4><p>Parsed API responses for gauge readings and needle color zones, then connected the web dashboard, OLED display, I2S audio, and Telegram status alerts.</p></section>
-            <section><span>04 / RESULT</span><h4>Working prototype demonstrated to faculty</h4><p>The prototype calculated resistors locally and reported safe, warning, and danger gauge conditions through its display and notification outputs.</p></section>
-          </div>
+    <!-- 1 ======================================================== -->
+    <article class="project" id="gauge-reader">
+      <div class="text">
+        <h2><span class="n">1</span>AI-assisted pressure gauge reader and resistor calculator</h2>
+        <p class="meta">MCE242 course project, 2026. Team of two; I worked on the firmware and IoT side.</p>
+      </div>
 
-          <div class="mce242-hero mce242-hero-compact">
-            <figure class="prototype-photo prototype-photo-main">
-              <img src="assets/mce242/prototype-front-new.png" alt="Front view of the ESP32-S3-CAM prototype with OLED display, camera, speaker, and connected modules" width="906" height="872" loading="lazy">
-              <figcaption><span>01</span> Front view · Complete prototype</figcaption>
-            </figure>
-            <div class="mce-demo-panel">
-              <p class="case-kicker">Working prototype</p>
-              <h4>See both modes in action</h4>
-              <p>The demonstration shows the resistor calculator, gauge image capture, AI analysis, OLED output, Telegram notification, and audio alert.</p>
-              <a class="demo-link" href="https://youtu.be/fDfO5gYfs7E?si=2m7p-_Mqk96DDUod" target="_blank" rel="noreferrer">
-                <span class="play-icon" aria-hidden="true">▶</span>
-                Watch system demo
-                <b aria-hidden="true">↗</b>
-              </a>
-              <a class="demo-link demo-link-secondary" href="https://github.com/EIFFELJAA/engineering-project-portfolio/tree/main/source-code/ai-meter-reader" target="_blank" rel="noreferrer">
-                <span aria-hidden="true">&lt;/&gt;</span>
-                View source code
-                <b aria-hidden="true">↗</b>
-              </a>
-            </div>
-          </div>
-
-          <div class="prototype-evidence" aria-label="Prototype interfaces and working results">
-            <figure>
-              <img src="assets/mce242/gauge-analyzer-interface.png" alt="Gauge Analyzer web interface with preview, manual analysis, and automatic monitoring controls" width="958" height="1996" loading="lazy">
-              <figcaption><span>02 / WEB CONTROL</span><b>Gauge Analyzer interface</b><small>Preview, analyze now, and automatic 30-second monitoring controls</small></figcaption>
-            </figure>
-            <figure>
-              <img src="assets/mce242/live-gauge-test.png" alt="Camera module capturing a pressure gauge during a live prototype test" width="1010" height="2103" loading="lazy">
-              <figcaption><span>03 / LIVE TEST</span><b>Gauge image capture</b><small>The camera reads the pressure gauge before cloud analysis</small></figcaption>
-            </figure>
-            <figure>
-              <img src="assets/mce242/telegram-gauge-results.png" alt="Telegram messages showing AI gauge analysis results for safe and warning pressure readings" width="1320" height="2107" loading="lazy">
-              <figcaption><span>04 / TELEGRAM</span><b>Remote status notifications</b><small>AI readings reported with value, color, status, confidence, and explanation</small></figcaption>
-            </figure>
-            <figure>
-              <img src="assets/mce242/resistor-web-result.png" alt="ESP32-S3-CAM prototype beside a phone showing the matching 200 ohm plus or minus 1 percent web result" width="1368" height="1824" loading="lazy">
-              <figcaption><span>05 / RESISTOR MODE</span><b>Matching browser result</b><small>The offline 200 Ω ±1% calculation displayed on the prototype and web interface</small></figcaption>
-            </figure>
-          </div>
-
-          <div class="mode-grid" aria-label="System operating modes">
-            <section>
-              <span class="mode-number">MODE / 01</span>
-              <h4>Resistor Calculator</h4>
-              <p>The user selects the color bands for a 4- or 5-band resistor. The ESP32-S3 calculates resistance and tolerance locally, then displays the result on the web interface and OLED.</p>
-              <div class="mode-route"><b>Color input</b><i>→</i><b>Offline calculation</b><i>→</i><b>OLED + Web</b></div>
-            </section>
-            <section>
-              <span class="mode-number">MODE / 02</span>
-              <h4>Gauge Analyzer</h4>
-              <p>An on-demand Preview image helps align the OV5640 camera. Manual analysis or 30-second automatic monitoring sends a fresh capture to Gemini through HTTPS, then parses the gauge value, needle color zone, and risk status.</p>
-              <div class="mode-route"><b>Camera</b><i>→</i><b>Cloud AI</b><i>→</i><b>OLED + Telegram + Audio</b></div>
-            </section>
-          </div>
-
-          <div class="system-strip" aria-label="System architecture">
-            <span>OV5640 AF</span><i>→</i><span>ESP32-S3</span><i>→</i><span>HTTPS / Base64</span><i>→</i><span>Gemini AI</span><i>→</i><span>JSON Result</span>
-          </div>
-
-          <div class="case-story mce242-iterations" aria-label="Engineering iterations">
-            <section>
-              <span>01 / RESPONSIVENESS</span>
-              <h4>Reduced preview load</h4>
-              <p>Continuous image streaming overloaded the controller. I replaced it with on-demand capture triggered by Preview or Analyze requests.</p>
-            </section>
-            <section>
-              <span>02 / IMAGE QUALITY</span>
-              <h4>Improved gauge clarity</h4>
-              <p>The camera was upgraded from OV2640 to autofocus OV5640, with VGA resolution and JPEG quality 10 for clearer dial details.</p>
-            </section>
-            <section>
-              <span>03 / RELIABILITY</span>
-              <h4>Prevented stale readings</h4>
-              <p>The system flushes three buffered camera frames before each analysis to avoid stale images and uses stable USB-C power to address repeated board resets.</p>
-            </section>
-          </div>
-
-          <div class="test-results">
-            <div class="results-intro">
-              <p class="case-kicker">Validation</p>
-              <h4>Three pressure zones tested</h4>
-              <p>The prototype selected the higher-risk state at a color boundary and delivered each result through the appropriate output channels.</p>
-            </div>
-            <div class="result-card result-safe"><span>230</span><small>BAR</small><b>SAFE</b><p>Green zone<br>OLED status</p></div>
-            <div class="result-card result-warning"><span>300</span><small>BAR</small><b>WARNING</b><p>Boundary case<br>OLED + Telegram</p></div>
-            <div class="result-card result-danger"><span>500</span><small>BAR</small><b>DANGER</b><p>Red zone<br>OLED + Telegram</p></div>
-          </div>
-
-          <div class="drawing-gallery-header mce242-gallery-header">
-            <div>
-              <p class="case-kicker">System documentation</p>
-              <h4>Hardware connections and program flow</h4>
-            </div>
-            <p>Documentation developed alongside the working prototype.</p>
-          </div>
-          <div class="mce242-docs">
-            <figure>
-              <img src="assets/mce242/system-wiring.webp" alt="Hardware connection diagram for the ESP32-S3-CAM, OLED, speaker and amplifier" width="1105" height="1430" loading="lazy">
-              <figcaption><b>Hardware architecture</b><span>I2C · I2S · DVP/SCCB · HTTPS</span></figcaption>
-            </figure>
-            <figure class="flowchart-figure">
-              <a class="flowchart-open" href="assets/mce242/ai-meter-reader-flowchart.png" target="_blank" rel="noreferrer" aria-label="Open full-size AI Meter Reader flowchart">
-                <img src="assets/mce242/ai-meter-reader-flowchart.png" alt="AI Meter Reader flowchart showing system startup, resistor and pressure-gauge modes, automatic monitoring, and result notifications" width="1483" height="1872" loading="lazy">
-              </a>
-              <figcaption><b>Program flow</b><span>Open full size ↗</span></figcaption>
-            </figure>
-          </div>
+      <div class="split">
+        <figure>
+          <img src="assets/mce242/prototype-front-new.png" alt="Front view of the ESP32-S3-CAM prototype with OLED display, camera, speaker, and connected modules" width="906" height="872" loading="lazy">
+          <figcaption>Figure 1. The prototype: ESP32-S3-CAM, OV5640 camera, OLED and speaker.</figcaption>
+        </figure>
+        <div>
+          <p>The device runs on an ESP32-S3-CAM and has two modes.</p>
+          <p><b>Resistor mode</b> works offline. You pick the colour bands of a 4- or 5-band resistor on a web page served by the board, and the ESP32 calculates the resistance and tolerance and shows it on the OLED.</p>
+          <p><b>Gauge mode</b> uses the cloud. The OV5640 photographs a pressure gauge, the image is sent as Base64 over HTTPS to the Gemini API, and the JSON reply is parsed for the reading, the colour zone the needle is in, and a safe / warning / danger status. Results go to the OLED, a Telegram bot and a speaker driven over I2S. Analysis can be triggered by hand or run automatically every 30 s.</p>
+          <p>My part was parsing the API responses and connecting the outputs: the web dashboard, OLED, I2S audio and Telegram alerts.</p>
+          <p class="links">
+            <a href="https://youtu.be/fDfO5gYfs7E?si=2m7p-_Mqk96DDUod" target="_blank" rel="noreferrer">Demo video</a>
+            <a href="https://github.com/EIFFELJAA/engineering-project-portfolio/tree/main/source-code/ai-meter-reader" target="_blank" rel="noreferrer">Firmware source</a>
+            <a href="assets/mce242/ai-meter-reader-report.pdf" target="_blank" rel="noreferrer">Report (PDF)</a>
+          </p>
         </div>
-      </article>
+      </div>
 
-      <article class="project-card project-case-study" id="worm-gearbox">
-        <div class="project-number">02</div>
-        <div class="project-case-body">
-          <div class="project-content case-study-intro">
-            <div class="project-meta"><span>2025</span><span>Mechanical design · 2-person team</span></div>
-            <h3>Parametric Worm Gearbox CAD Assembly</h3>
-            <p>Modeled parametric 3D components in Autodesk Inventor, integrated standard parts such as oil seals and ball bearings, and checked the complete gearbox assembly for fit.</p>
-            <div class="tag-row"><span>Autodesk Inventor</span><span>Parametric 3D CAD</span><span>2D Drawings</span><span>Assembly Fit</span></div>
-          </div>
+      <div class="text">
+        <h3>Hardware</h3>
+        <table>
+          <tbody>
+            <tr><th>Controller</th><td>ESP32-S3-CAM</td></tr>
+            <tr><th>Camera</th><td>OV5640 with autofocus, VGA, JPEG quality 10</td></tr>
+            <tr><th>Display</th><td>OLED over I2C</td></tr>
+            <tr><th>Audio</th><td>I2S amplifier and speaker</td></tr>
+            <tr><th>Power</th><td>USB-C</td></tr>
+          </tbody>
+        </table>
 
-          <div class="case-hero">
-            <a class="drawing-feature" href="assets/mce212/exploded-assembly.pdf" target="_blank" rel="noreferrer" aria-label="Open the exploded assembly drawing as a PDF">
-              <img src="assets/mce212/exploded.png" alt="Exploded engineering drawing of the complete worm gearbox assembly" width="2807" height="1985" loading="lazy">
-              <span>Open full drawing <b aria-hidden="true">↗</b></span>
-            </a>
-            <div class="case-facts">
-              <p class="case-kicker">My responsibility</p>
-              <h4>Three parametric parts + assembly documentation</h4>
-              <p>I modeled the worm gear, top cover, and wheel-shaft end cover. The assembly also uses standard parts, including oil seals and ball bearings; the drawing set includes the oil seal and an exploded view.</p>
-              <dl>
-                <div><dt>Deliverables</dt><dd>Parametric 3D parts, 2D drawings, exploded view</dd></div>
-                <div><dt>Drawing work</dt><dd>Dimensions, surface roughness symbols, parts list</dd></div>
-                <div><dt>Design priority</dt><dd>Every mating feature and hole had to align in the final assembly</dd></div>
-              </dl>
-            </div>
-          </div>
+        <h3>What went wrong, and what I changed</h3>
+        <table>
+          <thead><tr><th>Problem</th><th>Fix</th></tr></thead>
+          <tbody>
+            <tr><td>Streaming the camera continuously overloaded the controller.</td><td>Removed the stream. The board now captures a single frame only when Preview or Analyze is pressed.</td></tr>
+            <tr><td>The original OV2640 camera didn't capture the dial details clearly enough.</td><td>Switched to an OV5640 with autofocus, at VGA and JPEG quality 10.</td></tr>
+            <tr><td>Risk of analysing a stale frame left in the camera buffer; repeated board resets.</td><td>Discard three buffered frames before each capture; power the board from a stable USB-C supply.</td></tr>
+          </tbody>
+        </table>
 
-          <div class="case-story" aria-label="Project case study">
-            <section>
-              <span>01 / PROBLEM</span>
-              <h4>Given dimensions did not assemble</h4>
-              <p>When the parts were modelled directly from the dimensions in the assignment, some components did not fit together and several mating features or holes did not align.</p>
-            </section>
-            <section>
-              <span>02 / APPROACH</span>
-              <h4>Designed around shared interfaces</h4>
-              <p>I checked assembly interference and clearances in CAD, then adjusted dimensions to resolve mismatched mating features and misaligned holes.</p>
-            </section>
-            <section>
-              <span>03 / WORK</span>
-              <h4>Modelled parts and production drawings</h4>
-              <p>I modeled the worm gear, top cover, and wheel-shaft end cover, then integrated standard parts including oil seals and ball bearings. I prepared 2D component drawings with dimensions and surface roughness symbols, plus an exploded assembly view and parts list.</p>
-            </section>
-            <section>
-              <span>04 / RESULT</span>
-              <h4>One coherent assembly</h4>
-              <p>The revised parts could be assembled as a single system, with mating geometry and hole locations made consistent across the components.</p>
-            </section>
-          </div>
+        <h3>Testing</h3>
+        <p>We tested the gauge mode at three readings: one in the green zone, one on a zone boundary and one in the red zone. At the boundary the system reported the higher-risk state.</p>
+        <table>
+          <thead><tr><th>Reading</th><th>Zone</th><th>Status reported</th></tr></thead>
+          <tbody>
+            <tr><td class="num">230 bar</td><td>Green</td><td><span class="st ok">Safe</span></td></tr>
+            <tr><td class="num">300 bar</td><td>Boundary</td><td><span class="st warn">Warning</span></td></tr>
+            <tr><td class="num">500 bar</td><td>Red</td><td><span class="st bad">Danger</span></td></tr>
+          </tbody>
+        </table>
+      </div>
 
-          <div class="drawing-gallery-header">
-            <div>
-              <p class="case-kicker">Selected drawings</p>
-              <h4>From individual parts to final assembly</h4>
-            </div>
-            <p>Click any drawing to inspect the full-resolution PDF.</p>
-          </div>
-          <div class="drawing-gallery">
-            <a class="drawing-card drawing-card-wide" href="assets/mce212/worm-gear.pdf" target="_blank" rel="noreferrer">
-              <img src="assets/mce212/worm-gear.png" alt="Production drawing of a 60-tooth worm gear" width="1985" height="1404" loading="lazy">
-              <span><b>Worm gear</b><small>60 teeth · keyway · section view</small></span>
-            </a>
-            <a class="drawing-card" href="assets/mce212/top-cover.pdf" target="_blank" rel="noreferrer">
-              <img src="assets/mce212/top-cover.png" alt="Production drawing of the gearbox top cover" width="1985" height="1404" loading="lazy">
-              <span><b>Top cover</b><small>Hole pattern · section view</small></span>
-            </a>
-            <a class="drawing-card" href="assets/mce212/end-cover-wheel-shaft.pdf" target="_blank" rel="noreferrer">
-              <img src="assets/mce212/end-cover.png" alt="Production drawing of the wheel shaft end cover" width="1985" height="1404" loading="lazy">
-              <span><b>Wheel-shaft end cover</b><small>Fits · GD&amp;T · PCD hole pattern</small></span>
-            </a>
-            <a class="drawing-card" href="assets/mce212/oil-seal.pdf" target="_blank" rel="noreferrer">
-              <img src="assets/mce212/oil-seal.png" alt="Production drawing of the gearbox oil seal" width="1985" height="1404" loading="lazy">
-              <span><b>Oil seal</b><small>Section view · chamfer detail</small></span>
-            </a>
-          </div>
-        </div>
-      </article>
+      <div class="row-4">
+        <figure>
+          <img src="assets/mce242/gauge-analyzer-interface.png" alt="Gauge Analyzer web interface with preview, manual analysis, and automatic monitoring controls" width="958" height="1996" loading="lazy">
+          <figcaption>Figure 2. Web interface served by the ESP32.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/mce242/live-gauge-test.png" alt="Camera module capturing a pressure gauge during a live prototype test" width="1010" height="2103" loading="lazy">
+          <figcaption>Figure 3. Capturing a gauge during testing.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/mce242/telegram-gauge-results.png" alt="Telegram messages showing AI gauge analysis results for safe and warning pressure readings" width="1320" height="2107" loading="lazy">
+          <figcaption>Figure 4. Telegram alerts for safe and warning readings.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/mce242/resistor-web-result.png" alt="ESP32-S3-CAM prototype beside a phone showing the matching 200 ohm plus or minus 1 percent web result" width="1368" height="1824" loading="lazy">
+          <figcaption>Figure 5. Resistor mode: 200 Ω ±1% on the OLED and the phone.</figcaption>
+        </figure>
+      </div>
 
-      <article class="project-card project-case-study" id="robocon">
-        <div class="project-number">03</div>
-        <div class="project-case-body">
-          <div class="project-content case-study-intro">
-            <div class="project-meta"><span>Jan–Mar 2026</span><span>Thonburi Robot Contest Club</span><span>Electrical subsystem team member</span></div>
-            <h3>ABU Robocon Electrical Subsystem</h3>
-            <p>Worked on the drive motor and power wiring for a competition robot. The drivetrain used four 12 V DC gearmotors, with two motors driving each wheel through a custom two-stage reduction system.</p>
-            <div class="tag-row"><span>12 V DC Gearmotors</span><span>Prik Thai Motor Drivers</span><span>3S LiPo</span><span>Wiring Harnesses</span></div>
-          </div>
+      <figure class="wide">
+        <a href="assets/mce242/firmware-flowchart.svg" target="_blank" rel="noreferrer"><img class="chart" src="assets/mce242/firmware-flowchart.svg" alt="Firmware flowchart in three parts: main program loop, web request handling, and the gauge analysis subroutine" width="1640" height="1330" loading="lazy"></a>
+        <figcaption>Figure 6. Firmware flowchart, drawn from <a href="https://github.com/EIFFELJAA/engineering-project-portfolio/blob/main/source-code/ai-meter-reader/ai_meter_reader.ino" target="_blank" rel="noreferrer">ai_meter_reader.ino</a>: (A) main loop, (B) web page handlers, (C) gauge analysis. <a href="assets/mce242/firmware-flowchart.svg" target="_blank" rel="noreferrer">Full size</a>.</figcaption>
+      </figure>
 
-          <div class="robocon-notes" aria-label="Robocon electrical work">
-            <p><b>Motor checks.</b> Bench-tested the unloaded drive motors with a regulated 12 V supply and 1 A current limit before assembly.</p>
-            <p><b>Electrical integration.</b> Connected the four gearmotors to Prik Thai motor drivers and fabricated power harnesses with soldered, heat-shrink-insulated motor leads for the 3S LiPo supply.</p>
-          </div>
+      <figure class="wide narrow">
+        <img class="doc" src="assets/mce242/system-wiring.webp" alt="Hardware connection diagram for the ESP32-S3-CAM, OLED, speaker and amplifier" width="1105" height="1430" loading="lazy">
+        <figcaption>Figure 7. Wiring diagram and pin table.</figcaption>
+      </figure>
+    </article>
 
-          <div class="robocon-gallery" aria-label="Robocon build photographs">
-            <figure>
-              <img src="assets/robocon/dual-motor-drive.png" alt="Two dual-motor wheel drive assemblies with gear reductions during Robocon preparation" width="3024" height="4032" loading="lazy">
-              <figcaption><span>01 / DRIVETRAIN</span><b>Dual-motor wheel assemblies</b><small>Four 12 V gearmotors arranged as two motors per driven wheel.</small></figcaption>
-            </figure>
-            <figure>
-              <img src="assets/robocon/chassis-wiring.png" alt="Robocon chassis beside a workbench with motor driver, breadboard, and wiring under development" width="2712" height="2897" loading="lazy">
-              <figcaption><span>02 / INTEGRATION</span><b>Chassis and control wiring</b><small>Motor driver and electrical connections being prepared beside the robot frame.</small></figcaption>
-            </figure>
-          </div>
-        </div>
-      </article>
+    <!-- 2 ======================================================== -->
+    <article class="project" id="worm-gearbox">
+      <div class="text">
+        <h2><span class="n">2</span>Parametric worm gearbox CAD assembly</h2>
+        <p class="meta">Course project, 2025. Team of two; Autodesk Inventor.</p>
+        <p>The assignment gave us the dimensions of a worm gearbox. When we modelled the parts straight from those numbers, some of them didn't fit together and several holes and mating faces didn't line up.</p>
+        <p>I modelled three of the parts: the worm gear (60 teeth), the top cover and the wheel-shaft end cover. I checked the assembly for interference and clearances in CAD and adjusted dimensions so the mating features and holes lined up, and integrated standard parts (oil seals and ball bearings). I also prepared 2D drawings with dimensions and surface roughness symbols (the end cover drawing also has fits and GD&amp;T), plus an exploded view with a parts list.</p>
+      </div>
 
+      <figure class="wide">
+        <a href="assets/mce212/exploded-assembly.pdf" target="_blank" rel="noreferrer"><img class="drawing" src="assets/mce212/exploded.png" alt="Exploded engineering drawing of the complete worm gearbox assembly" width="2807" height="1985" loading="lazy"></a>
+        <figcaption>Figure 8. Exploded assembly with parts list (<a href="assets/mce212/exploded-assembly.pdf" target="_blank" rel="noreferrer">PDF</a>).</figcaption>
+      </figure>
+
+      <div class="row-2">
+        <figure>
+          <a href="assets/mce212/worm-gear.pdf" target="_blank" rel="noreferrer"><img class="drawing" src="assets/mce212/worm-gear.png" alt="Production drawing of a 60-tooth worm gear" width="1985" height="1404" loading="lazy"></a>
+          <figcaption>Figure 9. Worm gear, with keyway and section view (<a href="assets/mce212/worm-gear.pdf" target="_blank" rel="noreferrer">PDF</a>).</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/mce212/top-cover.pdf" target="_blank" rel="noreferrer"><img class="drawing" src="assets/mce212/top-cover.png" alt="Production drawing of the gearbox top cover" width="1985" height="1404" loading="lazy"></a>
+          <figcaption>Figure 10. Top cover (<a href="assets/mce212/top-cover.pdf" target="_blank" rel="noreferrer">PDF</a>).</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/mce212/end-cover-wheel-shaft.pdf" target="_blank" rel="noreferrer"><img class="drawing" src="assets/mce212/end-cover.png" alt="Production drawing of the wheel shaft end cover" width="1985" height="1404" loading="lazy"></a>
+          <figcaption>Figure 11. Wheel-shaft end cover, with fits, GD&amp;T and PCD hole pattern (<a href="assets/mce212/end-cover-wheel-shaft.pdf" target="_blank" rel="noreferrer">PDF</a>).</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/mce212/oil-seal.pdf" target="_blank" rel="noreferrer"><img class="drawing" src="assets/mce212/oil-seal.png" alt="Production drawing of the gearbox oil seal" width="1985" height="1404" loading="lazy"></a>
+          <figcaption>Figure 12. Oil seal (<a href="assets/mce212/oil-seal.pdf" target="_blank" rel="noreferrer">PDF</a>).</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <!-- 3 ======================================================== -->
+    <article class="project" id="robocon">
+      <div class="text">
+        <h2><span class="n">3</span>ABU Robocon electrical subsystem</h2>
+        <p class="meta">Thonburi Robot Contest Club, January to March 2026. Electrical subsystem team.</p>
+        <p>Our robot's drivetrain used four 12 V DC gearmotors, two on each driven wheel, through a custom two-stage reduction.</p>
+        <p>Before assembly I bench-tested the motors unloaded on a regulated 12 V supply with the current limited to 1 A. I wired the four motors to Prik Thai motor drivers and made the power harnesses for the 3S LiPo pack, with soldered motor leads insulated in heat-shrink.</p>
+      </div>
+
+      <div class="row-2">
+        <figure>
+          <img class="photo" src="assets/robocon/dual-motor-drive.png" alt="Two dual-motor wheel drive assemblies with gear reductions during Robocon preparation" width="3024" height="4032" loading="lazy">
+          <figcaption>Figure 13. The two drive modules, two gearmotors per wheel.</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="assets/robocon/chassis-wiring.png" alt="Robocon chassis beside a workbench with motor driver, breadboard, and wiring under development" width="2712" height="2897" loading="lazy">
+          <figcaption>Figure 14. Wiring the motor driver next to the chassis.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <section class="text tools">
+      <h2>Tools I've used in these projects</h2>
+      <dl>
+        <div><dt>Embedded</dt><dd>ESP32-S3, Arduino C++, I2C, I2S, camera interface, HTTPS requests and JSON parsing, Telegram bot API</dd></div>
+        <div><dt>Mechanical</dt><dd>Autodesk Inventor (parts, assemblies, interference checks), 2D drawings with fits, GD&amp;T and surface roughness</dd></div>
+        <div><dt>Electrical</dt><dd>Bench power supply testing, DC motor drivers, soldering and harness work, LiPo power</dd></div>
+        <div><dt>Other</dt><dd>Wiring diagrams, flowcharts, technical reports, Git and GitHub</dd></div>
+      </dl>
+    </section>
+
+    <section class="text contact" id="contact">
+      <h2>Contact</h2>
+      <p>I'm looking for an engineering internship. My code and project files are on GitHub.</p>
+      <ul>
+        <!-- Add your own details here, for example:
+        <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></li>
+        <li>Résumé: <a href="assets/resume.pdf">PDF</a></li>
+        -->
+        <li>GitHub: <a href="https://github.com/EIFFELJAA" target="_blank" rel="noreferrer">github.com/EIFFELJAA</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer>
-    <p>CHAYUT NITIPALAKORN</p>
-    <p>ENGINEERING PROJECT PORTFOLIO</p>
-    <p>© 2026</p>
-  </footer>
-
+  <footer class="text">Chayut Nitipalakorn, 2026</footer>
   <script src="script.js"></script>
 </body>
 </html>

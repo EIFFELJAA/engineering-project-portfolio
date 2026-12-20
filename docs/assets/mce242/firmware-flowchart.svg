@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 1330" width="1640" height="1330">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,1 L10,5 L0,9 z" fill="#000"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#000" stroke="none">
+<g fill="#fff" stroke="#000" stroke-width="1.3">
+<rect x="105.0" y="67.0" width="170" height="36" rx="18.0"/>
+<rect x="65.0" y="133.0" width="250" height="54"/>
+<rect x="85.0" y="222.0" width="210" height="36"/>
+<polygon points="190,282.0 265.0,320 190,358.0 115.0,320"/>
+<rect x="65.0" y="383.0" width="250" height="54"/>
+<polygon points="94.0,463.0 314.0,463.0 286.0,507.0 66.0,507.0"/>
+<rect x="75.0" y="538.0" width="230" height="44"/>
+<rect x="75.0" y="628.0" width="230" height="44"/>
+<line x1="84.0" y1="628.0" x2="84.0" y2="672.0"/>
+<line x1="296.0" y1="628.0" x2="296.0" y2="672.0"/>
+<polygon points="190,703.0 275.0,745 190,787.0 105.0,745"/>
+<rect x="315.0" y="723.0" width="150" height="44"/>
+<polygon points="190,818.0 275.0,860 190,902.0 105.0,860"/>
+<polygon points="190,933.0 275.0,975 190,1017.0 105.0,975"/>
+<rect x="85.0" y="1053.0" width="210" height="44"/>
+<line x1="94.0" y1="1053.0" x2="94.0" y2="1097.0"/>
+<line x1="286.0" y1="1053.0" x2="286.0" y2="1097.0"/>
+<polyline points="190,103.0 190,133.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,187.0 190,222.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,258.0 190,282.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,358.0 190,383.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="265.0,320 340,320 340,240 295.0,240" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,437.0 190,463.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,507.0 190,538.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,582.0 190,628.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,672.0 190,703.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,787.0 190,818.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="275.0,745 315.0,745" fill="none" marker-end="url(#ah)"/>
+<polyline points="390,767.0 390,800 190,800" fill="none" marker-end="url(#ah)"/>
+<circle cx="190" cy="800" r="2.6" fill="#000"/>
+<polyline points="190,902.0 190,933.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,1017.0 190,1053.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="190,1097.0 190,1120 40,1120 40,605 190,605" fill="none" marker-end="url(#ah)"/>
+<circle cx="190" cy="605" r="2.6" fill="#000"/>
+<polyline points="105.0,860 40,860" fill="none"/>
+<circle cx="40" cy="860" r="2.6" fill="#000"/>
+<polyline points="105.0,975 40,975" fill="none"/>
+<circle cx="40" cy="975" r="2.6" fill="#000"/>
+<rect x="460.0" y="67.0" width="200" height="36" rx="18.0"/>
+<polygon points="560,133.0 645.0,175 560,217.0 475.0,175"/>
+<polygon points="719.0,148.0 949.0,148.0 921.0,202.0 691.0,202.0"/>
+<rect x="685.0" y="233.0" width="270" height="54"/>
+<rect x="695.0" y="318.0" width="250" height="54"/>
+<polygon points="560,403.0 645.0,445 560,487.0 475.0,445"/>
+<rect x="695.0" y="418.0" width="250" height="54"/>
+<polygon points="560,518.0 645.0,560 560,602.0 475.0,560"/>
+<rect x="715.0" y="538.0" width="210" height="44"/>
+<line x1="724.0" y1="538.0" x2="724.0" y2="582.0"/>
+<line x1="916.0" y1="538.0" x2="916.0" y2="582.0"/>
+<polygon points="560,633.0 645.0,675 560,717.0 475.0,675"/>
+<rect x="705.0" y="648.0" width="230" height="54"/>
+<polygon points="560,748.0 645.0,790 560,832.0 475.0,790"/>
+<rect x="715.0" y="768.0" width="210" height="44"/>
+<rect x="455.0" y="868.0" width="210" height="54"/>
+<rect x="715.0" y="967.0" width="210" height="36" rx="18.0"/>
+<polyline points="560,103.0 560,133.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="645.0,175 691.0,175" fill="none" marker-end="url(#ah)"/>
+<polyline points="645.0,445 695.0,445" fill="none" marker-end="url(#ah)"/>
+<polyline points="645.0,560 715.0,560" fill="none" marker-end="url(#ah)"/>
+<polyline points="645.0,675 705.0,675" fill="none" marker-end="url(#ah)"/>
+<polyline points="645.0,790 715.0,790" fill="none" marker-end="url(#ah)"/>
+<polyline points="820,202.0 820,233.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="820,287.0 820,318.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="560,217.0 560,403.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="560,487.0 560,518.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="560,602.0 560,633.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="560,717.0 560,748.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="560,832.0 560,868.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="945.0,345 990,345" fill="none"/>
+<circle cx="990" cy="345" r="2.6" fill="#000"/>
+<polyline points="945.0,445 990,445" fill="none"/>
+<circle cx="990" cy="445" r="2.6" fill="#000"/>
+<polyline points="925.0,560 990,560" fill="none"/>
+<circle cx="990" cy="560" r="2.6" fill="#000"/>
+<polyline points="935.0,675 990,675" fill="none"/>
+<circle cx="990" cy="675" r="2.6" fill="#000"/>
+<polyline points="925.0,790 990,790" fill="none"/>
+<circle cx="990" cy="790" r="2.6" fill="#000"/>
+<polyline points="990,345 990,940 820,940 820,967.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="560,922.0 560,940" fill="none"/>
+<circle cx="820" cy="940" r="2.6" fill="#000"/>
+<polyline points="560,940 819,940" fill="none"/>
+<rect x="1165.0" y="67.0" width="170" height="36" rx="18.0"/>
+<rect x="1125.0" y="133.0" width="250" height="44"/>
+<rect x="1140.0" y="207.0" width="220" height="36"/>
+<polygon points="1250,267.0 1325.0,305 1250,343.0 1175.0,305"/>
+<rect x="1120.0" y="373.0" width="260" height="54"/>
+<polygon points="1250,458.0 1335.0,500 1250,542.0 1165.0,500"/>
+<rect x="1125.0" y="578.0" width="250" height="44"/>
+<rect x="1435.0" y="578.0" width="130" height="44"/>
+<rect x="1125.0" y="662.0" width="250" height="36"/>
+<polygon points="1144.0,728.0 1384.0,728.0 1356.0,772.0 1116.0,772.0"/>
+<polygon points="1250,808.0 1335.0,850 1250,892.0 1165.0,850"/>
+<rect x="1415.0" y="823.0" width="170" height="54"/>
+<polygon points="1250,923.0 1335.0,965 1250,1007.0 1165.0,965"/>
+<rect x="1415.0" y="943.0" width="170" height="44"/>
+<polygon points="1250,1038.0 1335.0,1080 1250,1122.0 1165.0,1080"/>
+<rect x="1415.0" y="1058.0" width="170" height="44"/>
+<rect x="1175.0" y="1182.0" width="150" height="36" rx="18.0"/>
+<polyline points="1250,103.0 1250,133.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,177.0 1250,207.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,243.0 1250,267.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,343.0 1250,373.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,427.0 1250,458.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,542.0 1250,578.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1325.0,305 1500,305 1500,578.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1335.0,500 1500,500" fill="none"/>
+<circle cx="1500" cy="500" r="2.6" fill="#000"/>
+<polyline points="1500,622.0 1500,680 1375.0,680" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,622.0 1250,662.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,698.0 1250,728.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,772.0 1250,808.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1335.0,850 1415.0,850" fill="none" marker-end="url(#ah)"/>
+<polyline points="1335.0,965 1415.0,965" fill="none" marker-end="url(#ah)"/>
+<polyline points="1335.0,1080 1415.0,1080" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,892.0 1250,923.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,1007.0 1250,1038.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1250,1122.0 1250,1182.0" fill="none" marker-end="url(#ah)"/>
+<polyline points="1585.0,850 1612,850" fill="none"/>
+<circle cx="1612" cy="850" r="2.6" fill="#000"/>
+<polyline points="1585.0,965 1612,965" fill="none"/>
+<circle cx="1612" cy="965" r="2.6" fill="#000"/>
+<polyline points="1585.0,1080 1612,1080" fill="none"/>
+<circle cx="1612" cy="1080" r="2.6" fill="#000"/>
+<polyline points="1612,850 1612,1160 1250,1160" fill="none"/>
+<circle cx="1250" cy="1160" r="2.6" fill="#000"/>
+</g>
+<text x="190" y="35.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">A. Main program</tspan></text>
+<text x="190" y="53.2" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle"><tspan x="190" dy="0">setup() and loop()</tspan></text>
+<text x="190" y="89.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Start (power on)</tspan></text>
+<text x="190" y="148.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Initialise I2S speaker,</tspan><tspan x="190" dy="16">OLED (I2C) and camera</tspan><tspan x="190" dy="16">(OV5640, VGA, JPEG q10)</tspan></text>
+<text x="190" y="244.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Connect to Wi-Fi</tspan></text>
+<text x="190" y="324.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Connected?</tspan></text>
+<text x="190" y="398.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">HTTPS test request,</tspan><tspan x="190" dy="16">show IP address on OLED,</tspan><tspan x="190" dy="16">play start-up sound</tspan></text>
+<text x="190" y="481.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Telegram: "device online"</tspan><tspan x="190" dy="16">+ web address</tspan></text>
+<text x="190" y="556.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Start web server</tspan><tspan x="190" dy="16">(register page routes)</tspan></text>
+<text x="190" y="646.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Handle web request</tspan><tspan x="190" dy="16">(see B)</tspan></text>
+<text x="190" y="741.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Danger alarm</tspan><tspan x="190" dy="16">active?</tspan></text>
+<text x="390" y="741.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="390" dy="0">Beep if 0.9 s</tspan><tspan x="390" dy="16">since last beep</tspan></text>
+<text x="190" y="856.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Auto mode</tspan><tspan x="190" dy="16">ON?</tspan></text>
+<text x="190" y="971.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">First run, or 30 s</tspan><tspan x="190" dy="16">since last run?</tspan></text>
+<text x="190" y="1071.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="190" dy="0">Analyse gauge</tspan><tspan x="190" dy="16">(see C)</tspan></text>
+<text x="198" y="374.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="198" dy="0">Yes</tspan></text>
+<text x="271.0" y="316.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="271.0" dy="0">No</tspan></text>
+<text x="348" y="276.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="348" dy="0">wait</tspan><tspan x="348" dy="16">500 ms</tspan></text>
+<text x="182" y="803.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="end"><tspan x="182" dy="0">No</tspan></text>
+<text x="281.0" y="741.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="281.0" dy="0">Yes</tspan></text>
+<text x="198" y="918.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="198" dy="0">Yes</tspan></text>
+<text x="198" y="1033.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="198" dy="0">Yes</tspan></text>
+<text x="99.0" y="856.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="end"><tspan x="99.0" dy="0">No</tspan></text>
+<text x="99.0" y="971.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="end"><tspan x="99.0" dy="0">No</tspan></text>
+<text x="48" y="1144.2" font-size="12" font-weight="normal" font-style="italic" text-anchor="start"><tspan x="48" dy="0">repeat (loop)</tspan></text>
+<text x="710.0" y="35.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle"><tspan x="710.0" dy="0">B. Web request handling</tspan></text>
+<text x="710.0" y="53.2" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle"><tspan x="710.0" dy="0">one handler per page route</tspan></text>
+<text x="560" y="89.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="560" dy="0">Web request received</tspan></text>
+<text x="560" y="171.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="560" dy="0">Resistor</tspan><tspan x="560" dy="16">calculation?</tspan></text>
+<text x="820" y="163.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">Read band digits,</tspan><tspan x="820" dy="16">multiplier and tolerance</tspan><tspan x="820" dy="16">from web form</tspan></text>
+<text x="820" y="248.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">4-band: R = (10·b1 + b2) × mult</tspan><tspan x="820" dy="16">5-band: R = (100·b1 + 10·b2</tspan><tspan x="820" dy="16">+ b3) × mult</tspan></text>
+<text x="820" y="333.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">Show R ± tol on OLED</tspan><tspan x="820" dy="16">and web page, play</tspan><tspan x="820" dy="16">"complete" sound</tspan></text>
+<text x="560" y="441.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="560" dy="0">Preview</tspan><tspan x="560" dy="16">requested?</tspan></text>
+<text x="820" y="433.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">Send preview page; browser</tspan><tspan x="820" dy="16">requests /jpg and one</tspan><tspan x="820" dy="16">frame is captured</tspan></text>
+<text x="560" y="556.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="560" dy="0">Analyse</tspan><tspan x="560" dy="16">now?</tspan></text>
+<text x="820" y="556.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">Analyse gauge</tspan><tspan x="820" dy="16">(see C)</tspan></text>
+<text x="560" y="671.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="560" dy="0">Start auto</tspan><tspan x="560" dy="16">monitor?</tspan></text>
+<text x="820" y="663.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">Auto mode = ON,</tspan><tspan x="820" dy="16">alarm OFF (first analysis</tspan><tspan x="820" dy="16">on next loop)</tspan></text>
+<text x="560" y="786.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="560" dy="0">Stop auto</tspan><tspan x="560" dy="16">monitor?</tspan></text>
+<text x="820" y="786.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">Auto mode = OFF,</tspan><tspan x="820" dy="16">alarm OFF</tspan></text>
+<text x="560" y="883.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="560" dy="0">Send requested page</tspan><tspan x="560" dy="16">(home and resistor pages</tspan><tspan x="560" dy="16">also set auto mode OFF)</tspan></text>
+<text x="820" y="989.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="820" dy="0">Return to main loop</tspan></text>
+<text x="651.0" y="171.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="651.0" dy="0">Yes</tspan></text>
+<text x="651.0" y="441.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="651.0" dy="0">Yes</tspan></text>
+<text x="651.0" y="556.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="651.0" dy="0">Yes</tspan></text>
+<text x="651.0" y="671.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="651.0" dy="0">Yes</tspan></text>
+<text x="651.0" y="786.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="651.0" dy="0">Yes</tspan></text>
+<text x="568" y="233.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="568" dy="0">No</tspan></text>
+<text x="568" y="503.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="568" dy="0">No</tspan></text>
+<text x="568" y="618.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="568" dy="0">No</tspan></text>
+<text x="568" y="733.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="568" dy="0">No</tspan></text>
+<text x="568" y="848.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="568" dy="0">No</tspan></text>
+<text x="1310" y="35.2" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle"><tspan x="1310" dy="0">C. Analyse gauge</tspan></text>
+<text x="1310" y="53.2" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle"><tspan x="1310" dy="0">analyzeGaugeOnce()</tspan></text>
+<text x="1250" y="89.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Analyse gauge</tspan></text>
+<text x="1250" y="151.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Discard 3 buffered frames</tspan><tspan x="1250" dy="16">(200 ms apart)</tspan></text>
+<text x="1250" y="229.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Capture new frame</tspan></text>
+<text x="1250" y="301.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Capture</tspan><tspan x="1250" dy="16">OK?</tspan></text>
+<text x="1250" y="388.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Encode image as Base64,</tspan><tspan x="1250" dy="16">HTTPS POST to Gemini API</tspan><tspan x="1250" dy="16">(prompt + image)</tspan></text>
+<text x="1250" y="496.6" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">HTTP 200 and</tspan><tspan x="1250" dy="16">valid reply?</tspan></text>
+<text x="1250" y="596.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Read VALUE, COLOR and</tspan><tspan x="1250" dy="16">STATUS from reply text</tspan></text>
+<text x="1500" y="596.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1500" dy="0">Result =</tspan><tspan x="1500" dy="16">ERROR</tspan></text>
+<text x="1250" y="684.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Show result on OLED</tspan></text>
+<text x="1250" y="746.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Telegram: value, colour,</tspan><tspan x="1250" dy="16">status + raw reply</tspan></text>
+<text x="1250" y="846.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">DANGER</tspan><tspan x="1250" dy="16">or red?</tspan></text>
+<text x="1500" y="838.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1500" dy="0">Play danger sound,</tspan><tspan x="1500" dy="16">turn danger alarm</tspan><tspan x="1500" dy="16">ON</tspan></text>
+<text x="1250" y="961.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">WARNING</tspan><tspan x="1250" dy="16">or yellow?</tspan></text>
+<text x="1500" y="961.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1500" dy="0">Alarm OFF, play</tspan><tspan x="1500" dy="16">warning sound</tspan></text>
+<text x="1250" y="1076.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">SAFE</tspan><tspan x="1250" dy="16">or green?</tspan></text>
+<text x="1500" y="1076.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1500" dy="0">Alarm OFF, play</tspan><tspan x="1500" dy="16">safe sound</tspan></text>
+<text x="1250" y="1204.5" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle"><tspan x="1250" dy="0">Return</tspan></text>
+<text x="1258" y="359.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1258" dy="0">Yes</tspan></text>
+<text x="1258" y="558.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1258" dy="0">Yes</tspan></text>
+<text x="1331.0" y="301.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1331.0" dy="0">No</tspan></text>
+<text x="1341.0" y="496.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1341.0" dy="0">No</tspan></text>
+<text x="1341.0" y="846.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1341.0" dy="0">Yes</tspan></text>
+<text x="1341.0" y="961.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1341.0" dy="0">Yes</tspan></text>
+<text x="1341.0" y="1076.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1341.0" dy="0">Yes</tspan></text>
+<text x="1258" y="908.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1258" dy="0">No</tspan></text>
+<text x="1258" y="1023.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1258" dy="0">No</tspan></text>
+<text x="1258" y="1138.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="1258" dy="0">No (no sound)</tspan></text>
+<text x="30" y="1269.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="30" dy="0">Notes: the resistor value is calculated on the ESP32 from the bands the user selects in the web form (no image processing).</tspan></text>
+<text x="30" y="1289.2" font-size="12" font-weight="normal" font-style="normal" text-anchor="start"><tspan x="30" dy="0">The gauge status (SAFE / WARNING / DANGER) comes from the Gemini reply; the firmware only reads it and picks the outputs. Source: ai_meter_reader.ino</tspan></text>
+</g>
+</svg>
